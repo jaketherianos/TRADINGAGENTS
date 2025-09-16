@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/jake.therianos/TradingAgents/mlruns/785113270869500008/465305cb61304df8a24f870fe2e04748/artifacts
+end_time: 1758036064511
+entry_point_name: ''
+experiment_id: '785113270869500008'
+lifecycle_stage: active
+run_id: 465305cb61304df8a24f870fe2e04748
+run_name: test_run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758036064483
+status: 3
+tags: []
+user_id: jake.therianos
